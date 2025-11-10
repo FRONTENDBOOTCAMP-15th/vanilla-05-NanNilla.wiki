@@ -29,4 +29,7 @@
 ---
 
 ## 💬 기타
+[바닐라 프로젝트 노션](https://www.notion.so/Notion-2a42ca78c0eb80c5825ff902471fd485)
+[개발 서버 주](https://nike-vanilla.netlify.app/)
+
 문의나 제안은 [이슈 탭](../issues)에서 남겨주세요 :)
