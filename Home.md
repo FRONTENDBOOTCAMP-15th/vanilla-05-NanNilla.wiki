@@ -5,6 +5,14 @@
 
 ---
 
+## 👥 팀원 소개
+- [주희님](https://github.com/tjwngml)
+- [현욱님](https://github.com/holyhw)
+- [<span title="유진B">코드님</span>](https://github.com/nomineaquae)
+- [<span title="유진A">코드님</span>](https://github.com/UJin1122)
+
+---
+
 ## 🧩 주요 기능
 - ✅ 메인 페이지 상품 리스트
 - 🛒 장바구니 기능
