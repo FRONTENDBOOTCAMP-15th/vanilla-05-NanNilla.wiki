@@ -11,7 +11,7 @@
 | <span title="서주희">주희님</span> | [@tjwngml](https://github.com/tjwngml) | PM |
 | <span title="유현욱">현욱님</span> | [@holyhw](https://github.com/holyhw) | 발표 |
 | <span title="이유진B">코드님</span> | [@nomineaquae](https://github.com/nomineaquae) | PL |
-| <span title="이유진A">바바님</span> | [@UJin1122](https://github.com/UJin1122) | 서기 |
+| <span title="이유진A">바바님</span> | [@UJin1122](https://github.com/UJin1122) | 문서 |
 
 
 ---
