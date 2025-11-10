@@ -29,6 +29,7 @@
 
 ## 📁 문서 구조
 ```text
+ex) convention file
 /project-root
 |
 ├── index.html
