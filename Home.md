@@ -28,8 +28,30 @@
 ---
 
 ## 📁 문서 구조
-| 문서 | 설명 |
-|------|------|
+```text
+/project-root
+|
+├── index.html
+├── /assets
+│   ├── /images
+│   ├── /fonts
+│   └── /icons
+│
+├── /css
+│   └── main.css
+│
+├── /js
+│   ├── app.js
+│   └── utils.js
+│
+├── /components
+│   ├── header.js
+│   └── card.js
+│
+└── /docs
+    └── CONVENTION.md
+```
+
 
 
 ---
