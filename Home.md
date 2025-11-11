@@ -59,7 +59,7 @@ ex) convention file
 
 ## 🧠 기술 스택
 - **Frontend:** HTML, CSS, JavaScript  
-- **Tool:** Figma, GitHub, Netlify, Postman  
+- **Tool:** Figma, GitHub, Netlify, Bruno  
 
 
 ---
