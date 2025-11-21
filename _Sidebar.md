@@ -1,3 +1,5 @@
+<img src="https://images.unsplash.com/photo-1590692995294-564cea87a687?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=3600" width="220px" height="150px">
+
 # [Home](https://github.com/FRONTENDBOOTCAMP-15th/vanilla-05-NanNilla/wiki)
 
 ## [프로젝트 노션](https://www.notion.so/Notion-2a42ca78c0eb80c5825ff902471fd485)
