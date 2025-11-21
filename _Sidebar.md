@@ -39,5 +39,5 @@
 
 ## Convention
 
-- [git 컨벤션](git-convention.md)
+- [git 컨벤션](gitconvention)
 - [코딩 컨벤션](code-convention)
