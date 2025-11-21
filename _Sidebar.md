@@ -1,16 +1,16 @@
 # [Home](https://github.com/FRONTENDBOOTCAMP-15th/vanilla-05-NanNilla/wiki)
 
-## [Notion Home](https://www.notion.so/Notion-2a42ca78c0eb80c5825ff902471fd485)
+## [프로젝트 노션](https://www.notion.so/Notion-2a42ca78c0eb80c5825ff902471fd485)
 
-## [Development Server](https://nike-vanilla.netlify.app/)
+## [개발 서버](https://nike-vanilla.netlify.app/)
 
-## [requirement](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
+## [요구사항 명세](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
 
-## [Backlog](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
+## [백로그](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
 
-## [Additional Links](Link.md)
+## [참고 링크](Link.md)
 
-## Daily-and-sprint
+## 회의 기록
 
 <details>
     <summary> 데일리 스크럼 </summary>
