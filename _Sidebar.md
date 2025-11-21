@@ -40,4 +40,4 @@
 ## Convention
 
 - [git 컨벤션](git-convention.md)
-- [코딩 컨벤션](code-convention.md)
+- [코딩 컨벤션](code-convention)
