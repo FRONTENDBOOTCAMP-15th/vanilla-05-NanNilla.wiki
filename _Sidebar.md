@@ -1,4 +1,3 @@
-<img src="https://images.unsplash.com/photo-1590692995294-564cea87a687?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=3600" width="270px" height="150px">
 
 # [Home](https://github.com/FRONTENDBOOTCAMP-15th/vanilla-05-NanNilla/wiki)
 
