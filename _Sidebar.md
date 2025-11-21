@@ -4,9 +4,7 @@
 
 ## [개발 서버](https://nike-vanilla.netlify.app/)
 
-## [요구사항 명세](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
-
-## [백로그](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
+## [요구사항 명세 & 백로그](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
 
 ## [참고 링크](Link.md)
 
