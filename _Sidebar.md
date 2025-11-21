@@ -6,7 +6,7 @@
 
 ## [요구사항 명세 & 백로그](https://www.notion.so/Notion-2a42ca78c0eb80a4a1c3cfc307fca4e4)
 
-## [참고 링크](Link.md)
+## [참고 링크](Link)
 
 ## 회의 기록
 
