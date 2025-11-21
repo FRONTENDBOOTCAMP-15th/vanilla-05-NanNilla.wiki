@@ -1,71 +1,44 @@
 ## 🚀 프로젝트 소개
-이 프로젝트는 **나이키 공식 웹사이트를 클론코딩**하며  
-프론트엔드 전반(HTML, CSS, JS)을 학습하기 위해 진행되었습니다.  
 
----
+이 프로젝트는 **나이키 공식 웹사이트를 클론코딩**하며  
+프론트엔드 전반(HTML, CSS, JS)을 학습하기 위해 진행되었습니다.
 
 ## 👥 팀원 소개
-| 이름 | 깃허브 | 역할 |
-|------|---------|------|
-| <span title="서주희">주희님</span> | [@tjwngml](https://github.com/tjwngml) | PM |
-| <span title="유현욱">현욱님</span> | [@holyhw](https://github.com/holyhw) | 발표 |
-| <span title="이유진B">코드님</span> | [@nomineaquae](https://github.com/nomineaquae) | PL |
-| <span title="이유진A">바바님</span> | [@UJin1122](https://github.com/UJin1122) | 문서 |
 
+|                      [서주희](https://github.com/tjwngml)                      |                      [유현욱](https://github.com/holyhw)                       |
+| :----------------------------------------------------------------------------: | :----------------------------------------------------------------------------: |
+| <img src="https://avatars.githubusercontent.com/u/226293705?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/162965202?v=4" width="200"/> |
+|                                       PM                                       |                                      발표                                      |
 
----
+|                   [이유진B](https://github.com/nomineaquae)                    |                     [이유진A](https://github.com/UJin1122)                     |
+| :----------------------------------------------------------------------------: | :----------------------------------------------------------------------------: |
+| <img src="https://avatars.githubusercontent.com/u/103316432?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/226252773?v=4" width="200"/> |
+|                                    PL(CODE)                                    |                                   서기(BABA)                                   |
 
-## 🧩 주요 기능
-- ✅ 메인 페이지 
-- 📄 상품 리스트
-- 👟 제품 상세 페이지
-- ❤️ 위시리스트
-- 🛒 장바구니 기능
-- 👤 로그인/회원가입
-- 🔍 매장 찾기
+## 🗣️회의 기록
 
+**바닐라 프로젝트 기간 : 2025.11.10~2025.11.24 ( 수업일수 10일, 휴강일 1일, 주말 4일 포함 , 총 15일)**
 
----
+### 데일리 스크럼
 
-## 📁 문서 구조
-```text
-ex) convention file
-/project-root
-|
-├── index.html
-├── /assets
-│   ├── /images
-│   ├── /fonts
-│   └── /icons
-│
-├── /css
-│   └── main.css
-│
-├── /js
-│   ├── app.js
-│   └── utils.js
-│
-├── /components
-│   ├── header.js
-│   └── card.js
-│
-└── /docs
-    └── CONVENTION.md
-```
+#### 11월
 
+| 일  |              월              |              화              |              수              |              목              |              금              | 토  |
+| :-: | :--------------------------: | :--------------------------: | :--------------------------: | :--------------------------: | :--------------------------: | :-: |
+|     |                              |                              |                              |                              |                              |  1  |
+|  2  |              3               |              4               |              5               |              6               |              7               |  8  |
+|  9  | [10](11-10-데일리-스크럼.md) | [11](11-11-데일리-스크럼.md) | [12](11-12-데일리-스크럼.md) | [13](11-13-데일리-스크럼.md) | [14](11-14-데일리-스크럼.md) | 15  |
+| 16  | [17](11-17-데일리-스크럼.md) | [18](11-18-데일리-스크럼.md) | [19](11-19-데일리-스크럼.md) | [20](11-20-데일리-스크럼.md) | [21](11-21-데일리-스크럼.md) | 22  |
+| 23  |  [24](11-24-발표-리허설.md)  |              25              |              26              |              27              |              28              | 29  |
+| 30  |                              |                              |                              |                              |                              |     |
 
+### 주간 스프린트 회의
 
----
+|                   Week1                    |                   Week2                    |
+| :----------------------------------------: | :----------------------------------------: |
+| [11월 10일 - 11월 14일](Week1-스프린트.md) | [11월 17일 - 11월 21일](Week1-스프린트.md) |
 
 ## 🧠 기술 스택
-- **Frontend:** HTML, CSS, JavaScript  
-- **Tool:** Figma, GitHub, Netlify, Bruno  
 
-
----
-
-## 🔗 링크
-[바닐라 프로젝트 노션](https://www.notion.so/Notion-2a42ca78c0eb80c5825ff902471fd485)   
-[개발 서버 주소](https://nike-vanilla.netlify.app/)
-
-문의나 제안은 [이슈 탭](../issues)에서 남겨주세요 :)
+- **Frontend:** HTML, CSS, JavaScript , TypeScript
+- **Tool:** Figma, GitHub, Netlify, Bruno, MongoDB
