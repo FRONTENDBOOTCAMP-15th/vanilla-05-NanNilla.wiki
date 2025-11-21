@@ -30,8 +30,8 @@
 <details>
     <summary>주간 스프린트 회의</summary>
 
-- [Week1](Week1-스프린트.md)
-- [Week2](Week2-스프린트.md)
+- [Week1](Week1-스프린트)
+- [Week2](Week2-스프린트)
 
 </details>
 
