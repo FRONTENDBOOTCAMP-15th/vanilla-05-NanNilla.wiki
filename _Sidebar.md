@@ -35,6 +35,8 @@
 
 </details>
 
+## [발표 자료](11-24-발표-리허설)
+
 ## Convention
 
 - [git 컨벤션](git-convention)
