@@ -28,7 +28,7 @@
 </details>
 
 <details>
-    <summary>주간 스프린트 회의</summary>
+    <summary>주간 스프린트 회고</summary>
 
 - [Week1](Week1-스프린트)
 - [Week2](Week2-스프린트)
