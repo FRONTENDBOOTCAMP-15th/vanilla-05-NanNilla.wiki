@@ -11,9 +11,14 @@
 
 | [서주희](https://github.com/tjwngml) | [유현욱](https://github.com/holyhw) |
 | :---: | :---: |
-| <img src="https://avatars.githubusercontent.com/u/226293705?v=4" width="200"/><br> <img src="https://img.shields.io/badge/PM_및_팀장-DB1AAD?style=for-the-badge&logoColor=white" /><br> 제품 상세 | <img src="https://avatars.githubusercontent.com/u/162965202?v=4" width="200"/><br> <img src="https://img.shields.io/badge/발표-18A57B?style=for-the-badge&logoColor=white" /><br> 상품 리스트 |
+| <img src="https://avatars.githubusercontent.com/u/226293705?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/162965202?v=4" width="200"/> |
+| <img src="https://img.shields.io/badge/PM_및_팀장-DB1AAD?style=for-the-badge&logoColor=white" /> | <img src="https://img.shields.io/badge/발표-18A57B?style=for-the-badge&logoColor=white" /> |
+| 제품 상세 | 상품 리스트 |
 | [이유진B](https://github.com/nomineaquae) | [이유진A](https://github.com/UJin1122) |
-| <img src="https://avatars.githubusercontent.com/u/103316432?v=4" width="200"/><br> <img src="https://img.shields.io/badge/PL(CODE)-8193A7?style=for-the-badge&logoColor=white" /><br> 메인 홈/회원가입/로그인 | <img src="https://avatars.githubusercontent.com/u/226252773?v=4" width="200"/><br> <img src="https://img.shields.io/badge/서기(BABA)-570B84?style=for-the-badge&logoColor=white" /><br> 장바구니 |
+| <img src="https://avatars.githubusercontent.com/u/103316432?v=4" width="200"/> | <img src="https://avatars.githubusercontent.com/u/226252773?v=4" width="200"/> |
+| <img src="https://img.shields.io/badge/PL(CODE)-8193A7?style=for-the-badge&logoColor=white" /> | <img src="https://img.shields.io/badge/서기(BABA)-570B84?style=for-the-badge&logoColor=white" /> |
+| 메인 홈/회원가입/로그인 | 장바구니 |
+
 
 ## 🗣️ 회의 기록
 
