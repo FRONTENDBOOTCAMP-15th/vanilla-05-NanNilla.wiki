@@ -6,5 +6,5 @@
   멋쟁이사자처럼 프론트엔드 스쿨 15기 바닐라 프로젝트 5조 NaNnilla<br>
   <br>
   Copyrightⓒ2025 Likelion 15th
-  <p><br><br></p>
+  <br>
 </div>
