@@ -142,24 +142,50 @@ insert_final_newline = true
 
 ```text
 /project-root
-|
-├── index.html
-├── /assets
-│   ├── /images
-│   ├── /fonts
-│   └── /icons
-|
-├── /css
-│   └── main.css
-|
-├── /js
-│   ├── app.js
-│   └── utils.js
-|
-├── /components
-│   ├── header.js
-│   └── card.js
-|
-└── /docs
-    └── CONVENTION.md
+│
+├── 📁 .github/
+├── 📁 .vscode/
+├── 📁 api/
+├── 📁 node_modules/
+├── 📁 public/
+│
+├── 📁 src/
+│   ├── 📁 components/
+│   ├── 📁 images/
+│   ├── 📁 pages/
+│   │   ├── 📄 cart.html
+│   │   ├── 📄 footer.html
+│   │   ├── 📄 header.html
+│   │   ├── 📄 itemdetail.html
+│   │   ├── 📄 itemlist.html
+│   │   ├── 📄 signin.html
+│   │   └── 📄 signup.html
+│   │
+│   ├── 📁 ts/
+│   │   ├── 📄 cart.ts
+│   │   ├── 📄 item-list.ts
+│   │   ├── 📄 itemdetail.ts
+│   │   ├── 📄 sign-in.ts
+│   │   └── 📄 sign-up.ts
+│   │
+│   ├── 📁 types/
+│   ├── 📁 utils/
+│   ├── 📄 style.css
+│   └── 📄 temp.ts
+│
+├── 📁 vanilla-05-NanNilla.wiki
+│
+├── 📄 .env
+├── 📄 .gitignore
+├── 📄 .prettierignore
+├── 📄 .prettierrc.cjs
+├── 📄 convention.md
+├── 📄 eslint.config.js
+├── 📄 index.html
+├── 📄 package-lock.json
+├── 📄 package.json
+├── 📄 README.md
+├── 📄 tsconfig.json
+└── 📄 vite.config.js
+
 ```

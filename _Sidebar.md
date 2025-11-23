@@ -1,4 +1,3 @@
-
 # [Home](https://github.com/FRONTENDBOOTCAMP-15th/vanilla-05-NanNilla/wiki)
 
 ## [프로젝트 노션](https://www.notion.so/Notion-2a42ca78c0eb80c5825ff902471fd485)
@@ -25,6 +24,7 @@
 - [11월 19일 수요일](11.19-데일리-스크럼)
 - [11월 20일 목요일](11.20-데일리-스크럼)
 - [11월 21일 금요일](11.21-데일리-스크럼)
+- [11월 22일 토요일](11.22-데일리-스크럼)
 
 </details>
 
